@@ -189,7 +189,7 @@ body {
   height: auto;
   /*	font-family: 'Battersea', Tahoma, sans-serif;
 */
-  font-family: "Berlingske", Tahoma, sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
   font-weight: 400;
   font-style: normal;
   /*	color: #474c55;
@@ -211,7 +211,7 @@ h5 {
 
 h1 {
   margin: 1rem 0;
-  font-family: "Berlingske", Tahoma, sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
   font-weight: 400;
   font-size: 28px;
   font-size: 1.75rem;
@@ -230,7 +230,7 @@ h2, h3 {
 
 h2 {
   /* font-family: 'Battersea', Tahoma, sans-serif; */
-  font-family: "Berlingske", Tahoma, sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
   font-weight: 700;
   font-size: 22px;
   font-size: 1.375rem;
@@ -294,7 +294,7 @@ i {
   font-style: italic;
   /*	font-family: 'Battersea', Tahoma, sans-serif;
 */
-  font-family: "Berlingske", Tahoma, sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
   font-weight: 300;
   line-height: inherit;
 }
@@ -304,7 +304,7 @@ b {
   font-weight: bold;
   /*	font-family: 'Battersea', Tahoma, sans-serif;
 */
-  font-family: "Berlingske", Tahoma, sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
   font-weight: 700;
   line-height: inherit;
 }
