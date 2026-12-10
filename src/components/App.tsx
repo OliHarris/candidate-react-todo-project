@@ -39,7 +39,8 @@ const App = () => {
         if (action.payload !== "") {
           setTodoVal("");
           newArray.push({
-            id: newArray.length + 1,
+            // one higher than the highest existing id, so ids stay unique after deletions
+            id: Math.max(0, ...newArray.map((todo) => todo.id)) + 1,
             name: action.payload,
             status: false,
           });
